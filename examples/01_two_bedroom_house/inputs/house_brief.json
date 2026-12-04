@@ -1,0 +1,49 @@
+{
+  "project": {
+    "name": "Two-Bedroom House",
+    "number": "HOUSE-001",
+    "client": "Example Client",
+    "organization": "Example Studio",
+    "date": "2026-09-14",
+    "units": "imperial"
+  },
+  "site": {
+    "width_ft": 80,
+    "depth_ft": 110,
+    "front_setback_ft": 20,
+    "rear_setback_ft": 20,
+    "side_setback_ft": 8
+  },
+  "building": {
+    "stories": 1,
+    "width_ft": 46,
+    "depth_ft": 32,
+    "wall_height_ft": 9,
+    "roof_level_ft": 9,
+    "ridge_height_ft": 14,
+    "roof_overhang_ft": 1.5,
+    "gross_area_sf": 1472,
+    "exterior_wall_thickness_in": 6,
+    "interior_wall_thickness_in": 4.5
+  },
+  "program": [
+    {"number": "101", "name": "Living / Dining / Kitchen", "target_area_sf": 750},
+    {"number": "102", "name": "Bedroom 1", "target_area_sf": 250},
+    {"number": "103", "name": "Bedroom 2", "target_area_sf": 180},
+    {"number": "104", "name": "Bathroom", "target_area_sf": 80},
+    {"number": "105", "name": "Utility / Storage", "target_area_sf": 80},
+    {"number": "106", "name": "Circulation", "target_area_sf": 132}
+  ],
+  "documentation": {
+    "floor_plan_scale": "1/4\" = 1'-0\"",
+    "elevation_scale": "1/4\" = 1'-0\"",
+    "sheets": [
+      {"number": "A-101", "name": "Ground Floor Plan"},
+      {"number": "A-201", "name": "Elevations and 3D View"}
+    ]
+  },
+  "outputs": {
+    "revit": "outputs/Two_Bedroom_House_Revit_BIM.rvt",
+    "pdf": "outputs/Two_Bedroom_House_Drawings.pdf"
+  }
+}

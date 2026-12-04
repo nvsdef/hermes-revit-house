@@ -1,0 +1,7 @@
+{
+  "name": "HouseRevitBridge",
+  "type": "extension",
+  "description": "Deterministic two-bedroom Revit demo API for OpenShell and local Qwen.",
+  "author": "NVIDIA",
+  "rocket_mode_compatible": true
+}

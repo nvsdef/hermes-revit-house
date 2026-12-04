@@ -1,0 +1,2 @@
+# House demo
+Start in the clone root. For a house build or requested edits use `agents/revit-engineer/skills/two-bedroom-house-revit/SKILL.md`. For connection failures use its sibling `revit-mcp-pyrevit/SKILL.md` and `docs/SETUP.md`. For the exact reference house run `python scripts/replay.py` once. A style preset changes multiple features. Do not change unrelated design features when answering a packaging or information request. Use a dedicated demo document and serialize Revit operations. Never publish profiles, generated models or logs automatically.
